@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><meta name="theme-color" content="#2f513b"><title>우리 농장</title><style>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><meta name="theme-color" content="#2f513b"><title>우리 농장 - 농장 꾸미기</title><style>
 *{box-sizing:border-box} :root{font-family:"Pretendard","Noto Sans KR","Apple SD Gothic Neo",system-ui,sans-serif;color:#203b29;background:#dcebd0;--dark:#315b39;--muted:#657e53;--line:#c9d8b6} [hidden]{display:none!important}body{margin:0;min-height:100dvh;background:#dfebd3;touch-action:manipulation;overscroll-behavior:none;-webkit-tap-highlight-color:transparent;user-select:none}button{font:inherit;color:inherit;border:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:transform .1s,background .15s;min-height:48px;font-weight:900}button:active{transform:scale(.96)}button:focus-visible{outline:3px solid #efad35;outline-offset:1px}button[aria-pressed="false"].sound-btn{background:#e4e6db;color:#6d7868;box-shadow:none}button:disabled{opacity:.55;cursor:not-allowed}.game{width:100%;max-width:1680px;margin:auto;padding:8px max(8px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left));display:grid;grid-template-columns:minmax(0,1fr) clamp(230px,25vw,320px);grid-template-rows:54px minmax(48px,auto) minmax(0,1fr) 92px;grid-template-areas:"header header" "guide guide" "scene controls" "seeds seeds";gap:8px;height:100dvh;min-height:530px;max-height:1200px}.top{grid-area:header;display:flex;gap:8px;align-items:center;min-width:0}.brand{display:flex;align-items:center;gap:8px;white-space:nowrap;flex:1}.logo{display:grid;place-items:center;width:44px;height:44px;background:#3e7448;border-radius:13px;font-size:26px;box-shadow:0 3px 0 #2d5234}h1{font-size:clamp(20px,2.7vw,31px);margin:0;letter-spacing:-1.2px;line-height:1.2;font-weight:950}.stats{display:flex;align-items:center;gap:6px}.stat{display:flex;align-items:center;justify-content:center;gap:5px;border:1px solid #cbdab8;background:#fffdf2;border-radius:12px;min-height:43px;padding:4px 9px;box-shadow:0 2px 0 #c5d4b5;white-space:nowrap}.stat span{font-size:21px}.stat b{font-size:clamp(14px,1.7vw,20px);font-weight:950}.audio-controls{display:flex;gap:6px}.sound-btn{border-radius:12px;min-width:49px;min-height:48px;display:flex;align-items:center;justify-content:center;gap:3px;background:#fdfdf0;border:1px solid #cfddbe;box-shadow:0 2px 0 #c5d4b5;color:#365d36;font-size:14px;padding:3px 6px}.sound-btn span{font-size:22px}.guide{grid-area:guide;display:flex;align-items:center;gap:9px;background:#fffdf2;border:2px solid #bbd19e;padding:4px 9px;border-radius:14px;min-width:0;box-shadow:0 2px 0 #c4d4b0}.guide-character{font-size:28px;flex-shrink:0}.guide-main{flex:1;min-width:0}.message{font-size:clamp(19px,2.25vw,28px);font-weight:950;line-height:1.18;overflow-wrap:break-word;color:#315b39}.alert{font-size:clamp(16px,1.8vw,23px);font-weight:950;color:#85541a;line-height:1.15}.guide.danger{background:#fff0bb;border-color:#e1a24a}.guide.danger .guide-character{animation:bounce .7s infinite alternate}.repeat{display:flex;align-items:center;justify-content:center;gap:6px;border-radius:11px;background:#e3efd2;color:#32593b;min-width:116px;min-height:44px;font-size:17px;border:1px solid #c7d9b1;padding:4px 10px;white-space:nowrap}.scene{grid-area:scene;position:relative;min-height:0;min-width:0;display:flex;align-items:center;justify-content:center;background:#87b85d;border:3px solid #fffdf0;border-radius:18px;overflow:hidden;box-shadow:0 3px 0 #adc59a;isolation:isolate}.scene canvas{width:100%;height:100%;display:block;object-fit:contain;touch-action:none;cursor:crosshair;background:#87b85d}.map-bottom{position:absolute;left:8px;right:8px;bottom:6px;display:flex;justify-content:space-between;gap:4px;pointer-events:none}#modeTag,#tracker{border-radius:12px;padding:4px 8px;font-size:clamp(12px,1.4vw,16px);background:#294b32c9;color:white;font-weight:850;white-space:nowrap;text-shadow:0 1px 2px #274320}.controls{grid-area:controls;display:flex;flex-direction:column;justify-content:space-between;gap:5px;min-height:0;background:#fffdf2;border:1px solid white;border-radius:17px;padding:8px;box-shadow:0 3px 0 #cadab8;overflow:visible}.vehicle{display:grid;grid-template-columns:1fr 1fr;gap:6px}.mode{background:#e9efdc;border:2px solid transparent;border-radius:12px;display:flex;align-items:center;justify-content:center;gap:5px;font-size:clamp(16px,1.9vw,22px);white-space:nowrap;padding:2px 4px;min-height:49px}.mode span{font-size:27px}.tool-title{color:#6b8057;font-size:14px;text-align:center;font-weight:850;line-height:1.1}.tools{display:grid;grid-template-columns:1fr 1fr;gap:6px;flex:1;min-height:0;grid-auto-rows:minmax(47px,1fr)}.tools button{background:#edf2df;border:2px solid transparent;border-radius:13px;display:flex;align-items:center;justify-content:center;gap:6px;padding:4px 3px;font-size:clamp(15px,1.8vw,22px);min-height:47px;white-space:nowrap}.tools button span{font-size:clamp(24px,2.8vw,34px)}.tools button small{font-weight:850;font-size:12px}.mode.active,.tools button.active,.crop.active{background:#d8efaf;border-color:#75a34b;box-shadow:inset 0 -3px 0 #b4d18a;color:#254b28}.tools .feed{background:#f5e2b9;color:#765522;border:2px solid #eed19a}.colors{display:flex;align-items:center;justify-content:center;gap:7px;min-height:30px;padding:1px 0}.colors small{font-size:clamp(12px,1.2vw,15px);font-weight:850;color:#657e53;white-space:nowrap}.colors>div{display:flex;align-items:center;justify-content:center;gap:5px}.swatch{min-width:26px;min-height:26px;width:26px;height:26px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px #aebc9c;padding:0}.swatch.active{box-shadow:0 0 0 2px #2f513b,0 0 0 4px #fff}.auto,.stop{border-radius:12px;display:flex;justify-content:center;align-items:center;gap:6px;min-height:48px;background:#376a3d;color:white;font-size:19px;box-shadow:0 2px 0 #244a2a;padding:4px 7px;white-space:nowrap}.auto span{font-size:26px}.auto small{font-size:13px;font-weight:800;background:#ffffff22;padding:4px 6px;border-radius:6px}.stop{background:#ffe1b3;color:#7a4424;box-shadow:0 2px 0 #d49d57;font-size:18px}.controls:has(#stop:not([hidden])) .auto{display:none}.seedbar{grid-area:seeds;display:flex;gap:8px;align-items:stretch;background:#fffdf2;padding:7px;border-radius:16px;box-shadow:0 3px 0 #c4d4b0;min-width:0}.seed-label{width:92px;flex-shrink:0;display:flex;flex-direction:column;justify-content:center;padding-left:6px;color:#355e39}.seed-label b{font-size:18px;font-weight:950;line-height:1.1}.seed-label small{font-size:11px;color:#71855c;margin-top:4px}.crops{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;flex:1;min-width:0}.crop{padding:4px 1px;background:#edf2df;border:2px solid transparent;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1px;font-size:clamp(15px,1.85vw,21px);min-width:0;font-weight:950;white-space:nowrap}.crop canvas{width:43px;height:43px;pointer-events:none}.footer{display:none}.danger .message{font-size:clamp(17px,1.9vw,23px)}@keyframes bounce{from{transform:translateY(-1px)}to{transform:translateY(2px)}}dialog{border:0;padding:22px 26px;background:#fffdf0;color:#2e5036;border-radius:24px;box-shadow:0 20px 60px #1c30274d;width:min(92vw,580px);max-height:92dvh;overflow:auto;text-align:center}dialog::backdrop{background:#253b2a80;backdrop-filter:blur(3px)}dialog h2{font-size:25px;letter-spacing:-1px;margin:4px 0 8px}dialog p{font-size:17px;color:#61784f;margin:0 0 15px}.dialog-icon{font-size:44px}.instructions{display:grid;grid-template-columns:1fr 1fr;gap:8px;text-align:left}.instructions div{border-radius:12px;background:#edf2dd;padding:11px;display:flex;flex-direction:column;gap:4px}.instructions b{font-size:20px}.instructions span{font-size:16px;color:#506643}#play,.dialog-close{margin-top:18px;padding:13px;border-radius:13px;background:#3d7842;color:#fff;width:100%;font-size:23px;font-weight:950;box-shadow:0 3px 0 #28542d;min-height:55px}.reset{background:none;color:#78886c;font-size:14px;text-decoration:underline;margin-top:10px;min-height:38px}#musicFile{width:100%;font-size:16px;padding:10px;background:#e7efd4;border-radius:10px}
 @media(min-width:1400px) and (orientation:landscape){.game{grid-template-rows:64px minmax(58px,auto) minmax(0,1fr) 108px;gap:12px;padding:12px}.controls{padding:12px;gap:9px}.crop canvas{width:58px;height:58px}.tools button span{font-size:36px}.vehicle button{min-height:64px}.auto{min-height:65px}.swatch{min-width:34px;min-height:34px}}
 @media(max-width:1100px) and (orientation:landscape){.game{grid-template-columns:minmax(0,1fr) 235px;grid-template-rows:50px minmax(48px,auto) minmax(0,1fr) 82px;gap:6px;padding:6px}.brand{gap:6px}.stats{gap:4px}.stat{padding:3px 7px}.sound-btn{min-width:46px;padding:2px 5px;font-size:12px}.sound-btn span{font-size:20px}.controls{padding:6px;gap:4px}.seedbar{padding:5px;gap:5px}.seed-label{width:72px;padding-left:3px}.seed-label b{font-size:16px}.seed-label small{display:none}.crop canvas{width:37px;height:37px}.swatch{width:26px;height:26px;min-width:26px;min-height:26px}.colors{gap:5px}.colors small{font-size:11px}.colors>div{gap:4px}.tool-title{font-size:13px}}
@@ -7,6 +7,22 @@
 @media(orientation:portrait){.game{height:auto;min-height:100dvh;grid-template-columns:1fr;grid-template-rows:auto auto auto auto auto;grid-template-areas:"header" "guide" "scene" "controls" "seeds";gap:7px;padding:7px}.top{flex-wrap:wrap;justify-content:space-between;gap:5px}.brand{flex:1}.brand h1{font-size:25px}.stats{order:3;justify-content:space-between;width:100%}.stat{flex:1;font-size:15px;min-height:41px}.stat b{font-size:15px}.sound-btn{min-width:43px;min-height:44px;flex-direction:column;gap:0;line-height:1;font-size:11px}.audio-controls{gap:4px}.guide{min-height:58px}.message{font-size:19px}.guide-character{font-size:25px}.repeat{min-width:54px;font-size:15px;flex-direction:column;gap:0;line-height:1;min-height:45px;padding:3px 5px}.repeat span{font-size:11px}.scene{aspect-ratio:1200/650;min-height:0}.controls{display:grid;grid-template-columns:1fr 1fr;gap:7px;padding:7px}.vehicle{grid-column:1;display:grid;gap:5px}.colors{grid-column:2;grid-row:1;flex-wrap:wrap;gap:4px}.tool-title{display:none}.tools{grid-column:1/-1;grid-template-columns:repeat(3,1fr);grid-auto-rows:minmax(54px,1fr)}.tools button{font-size:17px;min-height:54px}.tools button span{font-size:25px}.auto,.stop{grid-column:1/-1;min-height:52px}.mode{font-size:16px}.seedbar{flex-direction:column;gap:5px}.seed-label{width:auto;flex-direction:row;align-items:center;justify-content:flex-start;padding:0}.seed-label b{font-size:18px}.seed-label br{display:none}.seed-label small{display:none}.crops{grid-template-columns:repeat(4,1fr);grid-auto-rows:76px;gap:6px}.crop{font-size:18px}.crop canvas{width:40px;height:40px}.map-bottom{bottom:3px;left:4px;right:4px}#modeTag,#tracker{font-size:10px;padding:3px 6px}.instructions{grid-template-columns:1fr}.dialog-icon{font-size:35px}.guide.danger .message{font-size:18px}.alert{font-size:14px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 @media (orientation:landscape) and (min-width:820px){.colors{flex-direction:column;gap:3px;min-height:49px}.colors>div{gap:5px}.colors small{font-size:12px}.swatch{width:35px;height:35px;min-width:35px;min-height:35px}.tool-title{display:none}}
+/* Farm shop and compact tablet layout */
+.shop-open{display:flex;gap:6px;align-items:center;justify-content:center;white-space:nowrap;background:#f4cf76;border:2px solid #d6a747;box-shadow:0 2px 0 #c3a15b;border-radius:12px;color:#735024;font-size:17px;padding:4px 10px;min-height:44px}.shop-open span{font-size:24px}.shop-open.affordable{background:#ffda7f}.intro-shop{grid-column:1/-1}
+.shop{width:min(94vw,920px);max-height:94dvh;padding:14px 16px 12px;background:#fffdf0;text-align:left;border:3px solid #d7e0b6;overflow:auto;overscroll-behavior:contain}
+.shop-top{display:flex;align-items:center;gap:12px;margin-bottom:10px}.shop-top>div:first-child{flex:1}.shop h2{margin:0 0 3px;font-size:clamp(23px,3vw,31px);font-weight:950;letter-spacing:-1px}.shop p{font-size:15px;margin:0;color:#697e58;font-weight:700}.shop-wallet{border:2px solid #daaf54;background:#ffedb3;border-radius:12px;padding:9px 14px;white-space:nowrap;display:flex;align-items:center;gap:5px;font-size:23px;color:#825923;font-weight:950}.shop-close{display:grid;place-items:center;background:#e8edd7;border:1px solid #c6d6b3;border-radius:12px;font-size:30px;min-width:44px;min-height:44px;color:#365738}.shop-nav{display:grid;grid-template-columns:1fr 1fr;gap:7px;padding:5px;background:#e7edd5;border-radius:13px}.shop-nav button{border:2px solid transparent;background:transparent;border-radius:10px;font-size:19px;min-height:45px;color:#688055}.shop-nav button.selected{background:#fffdf3;border-color:#92b067;color:#2f5433;box-shadow:0 2px 0 #b7caa1}.shop-info{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 2px;color:#60774f;font-size:15px;font-weight:800;line-height:1.2}.shop-info b{white-space:nowrap;font-size:14px;background:#edf0d9;color:#557044;border-radius:8px;padding:5px 9px}.shop-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.shop-card{display:grid;grid-template-columns:110px minmax(0,1fr);grid-template-rows:auto 44px;gap:8px;background:#f3f5e7;border:2px solid #d7e4c5;border-radius:15px;padding:9px;min-width:0}.shop-card.applied{border-color:#9bb86b;background:#eef4dc}.shop-preview{width:110px;height:86px;object-fit:contain;border-radius:10px;background:#c0d99b;align-self:center;grid-row:1 / 3}.shop-detail{min-width:0;display:flex;flex-direction:column;justify-content:center;gap:3px}.shop-detail h3{margin:0;font-size:20px;letter-spacing:-.5px;line-height:1.15;font-weight:950}.shop-detail p{margin:0;font-size:13px;color:#627753;line-height:1.3;font-weight:700}.shop-buy{display:flex;align-items:center;justify-content:center;gap:6px;background:#3b7541;color:white;border-radius:10px;box-shadow:0 2px 0 #28512e;min-height:44px;font-size:17px;font-weight:950;white-space:nowrap;grid-column:2}.shop-buy:disabled{background:#e0e3d0;color:#8c927b;box-shadow:none;opacity:1}.shop-buy.equipped{background:#dcebc2;color:#516d3c;border:1px solid #b7cd92;box-shadow:none;font-size:14px}.shop-return{display:block;width:100%;margin-top:12px;background:#3d7044;border-radius:12px;color:#fff;font-size:21px;font-weight:950;min-height:48px;box-shadow:0 2px 0 #285431}
+@media(orientation:landscape){
+ .game{grid-template-columns:minmax(0,1fr) clamp(170px,18.5vw,245px);grid-template-rows:45px minmax(40px,auto) minmax(0,1fr) 63px;gap:5px;padding:5px;height:100dvh;min-height:470px}
+ .top{gap:5px}.brand{gap:5px}.brand h1{font-size:clamp(19px,2.2vw,28px)}.logo{width:37px;height:37px;font-size:22px}.stats{gap:4px}.stat{min-height:38px;padding:3px 6px;gap:4px}.stat span{font-size:18px}.stat b{font-size:clamp(13px,1.6vw,18px)}.sound-btn{min-height:41px;min-width:42px;padding:2px 4px;font-size:12px}.sound-btn span{font-size:18px}.audio-controls{gap:4px}.shop-open{min-height:42px;min-width:67px;font-size:16px;padding:3px 8px}.shop-open span{font-size:21px}
+ .guide{padding:2px 7px;gap:6px}.guide-character{font-size:23px}.message{font-size:clamp(17px,1.8vw,24px);line-height:1.15}.repeat{min-height:35px;font-size:15px;min-width:90px;padding:3px 8px}.guide.danger .message{font-size:clamp(15px,1.6vw,20px)}.alert{font-size:15px}
+ .scene{border-width:2px;border-radius:14px}.controls{padding:5px;gap:4px;border-radius:13px}.vehicle{gap:4px}.mode{font-size:clamp(12px,1.5vw,17px);min-height:42px;padding:2px;gap:3px}.mode span{font-size:21px}.tool-title{display:none}.tools{gap:4px;grid-auto-rows:minmax(44px,1fr)}.tools button{font-size:clamp(12px,1.45vw,16px);min-height:44px;border-radius:11px;gap:2px;padding:2px 1px;flex-direction:column;line-height:1.05}.tools button span{font-size:22px}.tools button small{font-size:10px}.colors{flex-direction:column;gap:3px;min-height:42px}.colors small{font-size:11px}.colors>div{gap:5px}.swatch{width:26px;height:26px;min-width:26px;min-height:26px}.auto,.stop{font-size:clamp(14px,1.6vw,19px);min-height:44px;padding:3px;gap:3px}.auto span{font-size:22px}.auto small{font-size:10px;padding:3px}
+ .seedbar{border-radius:13px;padding:4px;gap:6px}.seed-label{width:64px;padding-left:4px}.seed-label b{font-size:15px}.seed-label small{display:none}.crop{flex-direction:row;font-size:clamp(13px,1.6vw,18px);gap:4px;min-height:44px;border-radius:10px;padding:3px 1px}.crop canvas{width:29px;height:29px}.crops{gap:4px}
+}
+@media(orientation:landscape) and (max-width:850px){.pestStat{display:none}.brand h1{font-size:19px}.game{grid-template-columns:minmax(0,1fr) 168px}.crop{font-size:12px;gap:1px}.crop canvas{width:23px;height:23px}.seed-label{width:53px}.seed-label b{font-size:13px}.sound-btn b{display:none}.sound-btn{min-width:38px}.swatch{width:24px;height:24px;min-width:24px;min-height:24px}}
+@media(orientation:landscape) and (min-width:1200px){.game{grid-template-rows:50px minmax(42px,auto) minmax(0,1fr) 69px}.crop canvas{width:35px;height:35px}.tools button span{font-size:25px}.swatch{width:32px;height:32px;min-width:32px;min-height:32px}.shop-open{min-width:85px}}
+@media(orientation:portrait){.shop-open{min-width:59px;font-size:14px;min-height:43px;padding:3px 5px;gap:2px}.shop-open span{font-size:20px}.shop{padding:10px;width:95vw}.shop-top{gap:6px}.shop-wallet{font-size:19px;padding:7px}.shop-grid{grid-template-columns:1fr}.shop-card{grid-template-columns:99px 1fr}.shop-preview{width:99px}.shop-nav button{font-size:17px}.shop-info{font-size:13px}.crop canvas{width:31px;height:31px}.tools button span{font-size:22px}.crops{grid-auto-rows:64px}.seed-label{display:none}.shop-top h2{font-size:23px}.shop-top p{font-size:12px}.audio-controls{gap:3px}.sound-btn{min-width:39px}}
+@media(max-height:520px) and (orientation:landscape){.shop{padding:8px 11px}.shop-top{margin-bottom:6px}.shop h2{font-size:23px}.shop-nav button{min-height:38px}.shop-info{padding:5px 0}.shop-card{padding:6px;grid-template-columns:90px 1fr;grid-template-rows:auto 39px;gap:5px}.shop-preview{width:90px;height:72px}.shop-detail h3{font-size:17px}.shop-buy{min-height:39px;font-size:15px}.shop-return{min-height:40px;margin-top:7px;font-size:18px}}
+
 </style></head>
 <body>
 <main class="game">
@@ -18,9 +34,10 @@
     <div class="stat"><span>🧺</span><b id="harvests">0개</b></div>
     <div class="stat pestStat"><span>🐭</span><b id="caught">0마리 이동</b></div>
   </div>
+  <button id="shopOpen" class="shop-open" aria-label="농장 상점 열기"><span>🛍️</span><b>상점</b></button>
   <div class="audio-controls">
     <button id="voice" class="sound-btn" aria-label="음성 안내 끄기" aria-pressed="true"><span>🗣️</span><b>음성</b></button>
-    <button id="music" class="sound-btn" aria-label="배경음악 켜기" aria-pressed="false"><span>🎵</span><b>음악</b></button>
+    <button id="music" class="sound-btn" aria-label="배경음악 끄기" aria-pressed="true"><span>🎵</span><b>음악</b></button>
     <button id="sound" class="sound-btn" aria-label="효과음 끄기" aria-pressed="true"><span>🔊</span><b>효과</b></button>
     <button id="help" class="sound-btn" aria-label="도움말"><span>❔</span><b>도움</b></button>
   </div>
@@ -52,13 +69,21 @@
 <div class="seedbar"><div class="seed-label"><b>씨앗을<br>골라요!</b><small>심을 작물 선택</small></div><div id="crops" class="crops"></div></div>
 <div class="footer"><span id="saved">자동 저장 · 이 기기</span></div>
 </main>
-<dialog id="intro"><div class="dialog-icon">🌻</div><h2>우리 농장에 온 걸 환영해요!</h2><p>트랙터를 타고 농사를 지으며 목장 친구들을 돌봐요.</p><div class="instructions"><div><b>🚜 트랙터</b><span>도구를 골라 자동 작업을 눌러요.</span></div><div><b>🌱 씨앗</b><span>그림을 터치하고 빈 밭을 눌러요.</span></div><div><b>🐭 쥐</b><span>쥐나 쥐덫을 눌러 숲으로 보내요.</span></div><div><b>🐄 목장</b><span>동물을 눌러 먹이를 주거나 돌봐요.</span></div></div><button id="play">🔊 농장 시작하기!</button><p class="voice-note" style="font-size:12px;margin:12px 0 0">음성 안내는 기기의 한국어 읽어주기 기능을 사용해요.</p><button id="reset" class="reset">처음부터 다시 시작</button></dialog>
-<dialog id="musicDialog"><h2>🎵 배경음악</h2><p>태블릿에 저장된 음악 파일을 고르면 농사를 짓는 동안 작게 반복 재생해요.</p><input id="musicFile" type="file" accept="audio/*"><button id="closeMusic" class="dialog-close">닫기</button></dialog>
-<audio id="bgm" loop preload="auto"></audio>
+<dialog id="intro"><div class="dialog-icon">🌻</div><h2>우리 농장에 온 걸 환영해요!</h2><p>트랙터를 타고 농사를 지으며 목장 친구들을 돌봐요.</p><div class="instructions"><div><b>🚜 트랙터</b><span>도구를 골라 자동 작업을 눌러요.</span></div><div><b>🌱 씨앗</b><span>그림을 터치하고 빈 밭을 눌러요.</span></div><div><b>🐭 쥐</b><span>쥐나 쥐덫을 눌러 숲으로 보내요.</span></div><div><b>🐄 목장</b><span>동물을 눌러 먹이를 주거나 돌봐요.</span></div><div class="intro-shop"><b>🛍️ 상점</b><span>수확해서 모은 코인으로 농장을 꾸며요!</span></div></div><button id="play">🔊 농장 시작하기!</button><p class="voice-note" style="font-size:12px;margin:12px 0 0">음성 안내는 기기의 한국어 읽어주기 기능을 사용해요.</p><button id="reset" class="reset">처음부터 다시 시작</button></dialog>
+<dialog id="shopDialog" class="shop" aria-label="농장 꾸미기 상점">
+  <div class="shop-top"><div><h2>🛍️ 농장 꾸미기</h2><p>게임 코인으로 새로운 모습을 골라요!</p></div><div class="shop-wallet">🪙 <b id="shopCoins">100</b></div><button id="closeShop" class="shop-close" aria-label="상점 닫기">×</button></div>
+  <div class="shop-nav" role="tablist" aria-label="꾸미기 종류">
+    <button data-shop-tab="field" class="selected" role="tab" aria-selected="true">🥕 텃밭 꾸미기</button>
+    <button data-shop-tab="pasture" role="tab" aria-selected="false">🐄 목장 꾸미기</button>
+  </div>
+  <div class="shop-info"><span id="shopMessage" role="status">수확한 코인으로 원하는 물건을 골라요!</span><b id="shopOwned">0 / 8</b></div>
+  <div class="shop-grid" id="shopItems"></div>
+  <button id="shopReturn" class="shop-return">🌱 농장으로 돌아가기</button>
+</dialog>
 <script>
 'use strict';
 const $=s=>document.querySelector(s), canvas=$('#farm'),ctx=canvas.getContext('2d');
-const W=1200,H=650,FIELD={x:60,y:174,w:710,h:385,cols:8,rows:4};
+const W=1200,H=650,FIELD={x:46,y:165,w:725,h:397,cols:8,rows:4};
 const cw=FIELD.w/FIELD.cols,ch=FIELD.h/FIELD.rows;
 const crops=[
  {name:'고추',color:'#d54332',time:13,price:12},
@@ -79,7 +104,22 @@ function initial(){
  return {coins:100,harvests:0,caught:0,day:1,elapsed:0,color:0,traps:[],plots:Array.from({length:32},(_,i)=>({state:i<5?'crop':i<16?'tilled':'raw',crop:i%8,age:i<3?crops[i%8].time: i<5?5:0,water:false,sick:false}))};
 }
 let state=stored&&Array.isArray(stored.plots)&&stored.plots.length===32?stored:initial();
-let voiceEnabled=true,musicEnabled=false,audioUnlocked=false,guideText='도구를 골라주세요!',lastSpeech='',lastSpokenAt=0,priorityUntil=0,speechToken=0,selectedMusicURL=null,voiceError=false;
+const SHOP=[
+ {id:'flowers',category:'field',name:'알록달록 꽃길',price:60,desc:'텃밭 둘레에 예쁜 꽃이 피어요.',icon:'🌷'},
+ {id:'border',category:'field',name:'튼튼한 나무 테두리',price:100,desc:'멋진 나무 화단으로 바꿔요.',icon:'🪵'},
+ {id:'sprinkler',category:'field',name:'자동 스프링클러',price:190,desc:'자동으로 물을 줘서 더 빨리 자라요.',icon:'💧'},
+ {id:'soil',category:'field',name:'비옥한 황금 흙',price:330,desc:'수확 코인이 25% 늘어나요.',icon:'✨'},
+ {id:'fence',category:'pasture',name:'하얀 목장 울타리',price:80,desc:'깨끗한 흰색 울타리로 바꿔요.',icon:'🪵'},
+ {id:'barn',category:'pasture',name:'파란 지붕 목장',price:150,desc:'축사를 새 파란 지붕으로 꾸며요.',icon:'🏠'},
+ {id:'pond',category:'pasture',name:'반짝이는 작은 연못',price:220,desc:'목장에 푸른 연못이 생겨요.',icon:'🌊'},
+ {id:'hay',category:'pasture',name:'건초 창고',price:340,desc:'먹이 주기 보상이 4코인에서 6코인으로!',icon:'🌾'}
+];
+state.coins=Math.max(0,Math.floor(Number(state.coins)||0));
+state.owned=Array.isArray(state.owned)?state.owned.filter(id=>SHOP.some(a=>a.id===id)):[];
+state.decor=Array.isArray(state.decor)?state.decor.filter(id=>state.owned.includes(id)):[...state.owned];
+const has=id=>state.decor.includes(id),owned=id=>state.owned.includes(id);
+let shopTab='field',shopNotice='수확한 코인으로 원하는 물건을 골라요!';
+let voiceEnabled=true,musicEnabled=true,audioUnlocked=false,guideText='도구를 골라주세요!',lastSpeech='',lastSpokenAt=0,priorityUntil=0,speechToken=0,selectedMusicURL=null,voiceError=false;
 let selectedCrop=0,tool='plant',driving=false,queue=[],activeJob=null,autoRunning=false,currentTime=0,toastTimer=0,mouseClock=0,mouseDelay=24,mouseList=[],particles=[],lastSave=0,muted=false,audio;
 const actor={x:385,y:602,dir:1,phase:0,moving:false};
 const tractor={x:645,y:602,dir:0};
@@ -95,7 +135,38 @@ animals.forEach(a=>{a.hungry=0;a.lastFed=-100;a.lastPet=-100});
 let forest={x:1140,y:101};
 function save(){try{localStorage.setItem('uri-farm-v1',JSON.stringify({...state,traps:state.traps.map(t=>({x:t.x,y:t.y,caught:t.caught}))}));$('#saved').textContent='자동 저장 · 이 기기'}catch{}}
 const guideForTool={till:'밭 갈기 도구를 골랐어요. 갈아 놓지 않은 밭을 눌러 주세요.',plant:'씨앗을 골라 갈아 놓은 빈 밭을 눌러 주세요.',water:'물 주기 도구를 골랐어요. 자라는 작물을 눌러 주세요.',harvest:'수확 도구를 골랐어요. 노란 표시가 있는 다 자란 작물을 눌러 주세요.',trap:'쥐덫을 골랐어요. 원하는 빈 곳을 눌러 설치해 주세요.'};
-const bgmEl=$('#bgm');
+// Compact, built-in chiptune-style playback of the traditional public-domain tune Frère Jacques.
+// Melody is public domain; no remote audio downloads or separate music assets are needed.
+let musicBuffer=null,musicSource=null,musicGain=null,musicDucked=false;
+function makeMusicBuffer(){
+ const sampleRate=16000,beat=.57;
+ const phrase=[[60,1],[62,1],[64,1],[60,1],[60,1],[62,1],[64,1],[60,1],
+ [64,1],[65,1],[67,2],[64,1],[65,1],[67,2],
+ [67,.5],[69,.5],[67,.5],[65,.5],[64,1],[60,1],
+ [67,.5],[69,.5],[67,.5],[65,.5],[64,1],[60,1],
+ [60,1],[55,1],[60,2],[60,1],[55,1],[60,2]];
+ const total=phrase.reduce((n,a)=>n+a[1],0)*beat+beat*2;
+ const buffer=audio.createBuffer(1,Math.ceil(total*sampleRate),sampleRate),data=buffer.getChannelData(0);
+ let cursor=0;
+ for(const [midi,duration] of phrase){
+  const freq=440*Math.pow(2,(midi-69)/12),length=Math.floor(duration*beat*sampleRate),on=Math.floor(length*.92);
+  for(let i=0;i<on;i++){
+   const t=i/sampleRate,phase=(t*freq)%1;
+   const triangle=4*Math.abs(phase-.5)-1;
+   const tone=.84*triangle+.16*Math.sin(4*Math.PI*freq*t);
+   const envelope=Math.min(1,i/(sampleRate*.018),Math.max(0,(on-i)/(sampleRate*.075)));
+   if(cursor+i<data.length)data[cursor+i]+=tone*envelope*.52;
+  }
+  cursor+=length;
+ }
+ return buffer;
+}
+function startMusic(){
+ if(!musicEnabled||!audioUnlocked||!audio||musicSource||document.hidden)return;
+ try{if(!musicBuffer)musicBuffer=makeMusicBuffer();musicGain=audio.createGain();musicGain.gain.value=musicDucked?.045:.105;musicGain.connect(audio.destination);musicSource=audio.createBufferSource();musicSource.buffer=musicBuffer;musicSource.loop=true;musicSource.connect(musicGain);musicSource.start()}catch{musicSource=null}
+}
+function pauseMusic(){if(musicSource){try{musicSource.stop();musicSource.disconnect()}catch{}musicSource=null}if(musicGain){try{musicGain.disconnect()}catch{}musicGain=null}}
+
 function updateAudioButtons(){
  $('#voice').setAttribute('aria-pressed',String(voiceEnabled));$('#voice').setAttribute('aria-label',voiceEnabled?'음성 안내 끄기':'음성 안내 켜기');
  $('#voice').querySelector('span').textContent=voiceEnabled?'🗣️':'🔇';
@@ -105,10 +176,10 @@ function updateAudioButtons(){
 }
 function resumeAudio(){
  audioUnlocked=true;try{if(!audio){const C=window.AudioContext||window.webkitAudioContext;if(C)audio=new C()}if(audio?.state==='suspended')audio.resume().catch(()=>{})}catch{}
- if(musicEnabled&&bgmEl.src)bgmEl.play().catch(()=>{});
+ if(musicEnabled)startMusic();
 }
-function setMusic(on){musicEnabled=on;if(on&&bgmEl.src){bgmEl.volume=.25;bgmEl.play().catch(()=>{musicEnabled=false;updateAudioButtons();toast('음악 버튼을 다시 눌러 재생해 주세요.',4,false)});}else bgmEl.pause();updateAudioButtons()}
-function duckMusic(on){bgmEl.volume=on?.09:.25}
+function setMusic(on){musicEnabled=on;if(on){resumeAudio();startMusic()}else pauseMusic();updateAudioButtons()}
+function duckMusic(on){musicDucked=on;if(musicGain&&audio){try{musicGain.gain.setTargetAtTime(on?.045:.105,audio.currentTime,.08)}catch{}}}
 function cleanSpeech(msg){return msg.replace(/[\p{Extended_Pictographic}\p{Emoji_Presentation}\uFE0F\u200D]/gu,'').replace(/\+([0-9]+)\s*코인/g,'코인 $1개를 얻었어요!').replace(/\s+/g,' ').trim()}
 function cancelVoice(){speechToken++;if('speechSynthesis' in window)window.speechSynthesis.cancel();duckMusic(false)}
 function speakGuide(msg,priority=false,force=false){
@@ -140,7 +211,7 @@ function sound(type='click'){
 }
 function toast(msg,seconds=4,voice=true,priority=false){guideText=msg;$('#message').textContent=msg;toastTimer=currentTime+seconds;if(voice)speakGuide(msg,priority)}
 function stats(){
- $('#coins').textContent=state.coins.toLocaleString('ko-KR');$('#harvests').textContent=state.harvests+'개';$('#caught').textContent=state.caught+'마리 이동';$('#day').textContent=state.day+'일 차';$('#trapCount').textContent=state.traps.length+'/5';
+ $('#coins').textContent=state.coins.toLocaleString('ko-KR');$('#shopCoins').textContent=state.coins.toLocaleString('ko-KR');$('#shopOwned').textContent=state.owned.length+' / '+SHOP.length;$('#shopOpen').classList.toggle('affordable',SHOP.some(a=>!owned(a.id)&&a.price<=state.coins));$('#harvests').textContent=state.harvests+'개';$('#caught').textContent=state.caught+'마리 이동';$('#day').textContent=state.day+'일 차';$('#trapCount').textContent=state.traps.length+'/5';
  const threatened=mouseList.some(m=>!m.caught&&!m.leaving&&!m.reserved);$('#alert').hidden=!threatened;$('#guide').classList.toggle('danger',threatened);
  const ready=state.plots.filter(p=>p.state==='crop'&&p.age>=crops[p.crop].time&&!p.sick).length;
  $('#tracker').textContent=ready?'🧺 '+ready+'칸 수확할 수 있어요!': '🌱 밭을 가꾸고 목장 친구들을 돌봐요.';
@@ -161,7 +232,7 @@ function doPlot(j){
  if(t==='till'){if(!valid(p,t)){if(!j.auto)toast('이미 밭을 갈았거나 작물이 있어요.');return}Object.assign(p,{state:'tilled',age:0,water:false,sick:false});addParticle(loc.x,loc.y,'✦','#f5df9e')}
  else if(t==='plant'){if(!valid(p,t)){if(!j.auto)toast(p.state==='raw'?'먼저 밭 갈기로 흙을 준비해 주세요.':'이 밭에는 이미 작물이 있어요!');return}Object.assign(p,{state:'crop',crop:j.crop,age:0,water:false,sick:false});addParticle(loc.x,loc.y,'🌱')}
  else if(t==='water'){if(!valid(p,t)){if(!j.auto)toast(p.sick?'아픈 작물은 밭 갈기로 정리해 주세요.':'지금은 물을 줄 필요가 없어요.');return}p.water=true;p.age+=3;addParticle(loc.x,loc.y,'💧','#90e6fe')}
- else if(t==='harvest'){if(!valid(p,t)){if(!j.auto)toast(p.sick?'아픈 작물은 밭 갈기로 정리해 주세요.':'조금 더 자라면 수확할 수 있어요!');return}state.coins+=crops[p.crop].price;state.harvests++;addParticle(loc.x,loc.y,'+'+crops[p.crop].price+'🪙','#ffe478');Object.assign(p,{state:'tilled',age:0,water:false,sick:false});sound('harvest');if(!j.auto)toast('잘했어요! 작물을 수확했어요.');stats();return}
+ else if(t==='harvest'){if(!valid(p,t)){if(!j.auto)toast(p.sick?'아픈 작물은 밭 갈기로 정리해 주세요.':'조금 더 자라면 수확할 수 있어요!');return}const gain=Math.round(crops[p.crop].price*(has('soil')?1.25:1));state.coins+=gain;state.harvests++;addParticle(loc.x,loc.y,'+'+gain+'🪙','#ffe478');if(state.harvests%10===0){state.coins+=25;addParticle(loc.x,loc.y-29,'보너스 +25🪙','#ffe478');toast('수확 열 개 보너스! 코인 25개를 얻었어요!',5,true)}Object.assign(p,{state:'tilled',age:0,water:false,sick:false});sound('harvest');if(!j.auto)toast('잘했어요! 작물을 수확했어요.');stats();return}
  if(!j.auto)toast(t==='water'?'작물에 물을 줬어요!':t==='plant'?crops[j.crop].name+' 씨앗을 심었어요!':'밭을 갈았어요. 이제 씨앗을 심을 수 있어요.');sound(t==='water'?'water':'click');stats();
 }
 function runAuto(){
@@ -176,14 +247,14 @@ function enqueue(j,replace=true){if(replace){unreserve();queue=[];autoRunning=fa
 function releaseMouse(m,trap){
  if(m.leaving)return;m.reserved=false;m.caught=false;m.leaving=true;m.target={...forest};m.speed=280;
  if(trap){trap.caught=false;trap.mouse=null}
- state.caught++;state.coins+=5;addParticle(m.x,m.y,'+5🪙','#ffe478');toast('쥐를 숲으로 안전하게 보내요! +5 코인');sound('catch');stats();
+ state.caught++;state.coins+=10;addParticle(m.x,m.y,'+10🪙','#ffe478');toast('쥐를 숲으로 안전하게 보냈어요! +10 코인');sound('catch');stats();
 }
 function putTrap(j){ if(state.traps.length>=5){toast('쥐덫은 최대 5개까지 놓을 수 있어요.');return}
  if(state.traps.some(t=>distance(t,j)<45)){toast('조금 떨어진 곳에 쥐덫을 놓아요.');return}
  state.traps.push({x:clamp(j.x,25,W-25),y:clamp(j.y,155,H-55),caught:false});addParticle(j.x,j.y,'✓');toast('쥐덫을 설치했어요!');stats();sound();
 }
 function care(a,feed=false){
- if(feed){if(currentTime-a.lastFed<15){toast(a.name+'는 이미 배가 불러요.');return}a.lastFed=currentTime;a.hungry=0;state.coins+=4;addParticle(a.x,a.y-30,'♥','#ffded2');toast(a.name+'에게 '+(a.kind==='cow'?'건초':a.kind==='hen'||a.kind==='silkie'?'곡물':'사료')+'를 줬어요! +4 코인')}
+ if(feed){if(currentTime-a.lastFed<15){toast(a.name+'는 이미 배가 불러요.');return}a.lastFed=currentTime;a.hungry=0;const gain=has('hay')?6:4;state.coins+=gain;addParticle(a.x,a.y-30,'+'+gain+'🪙','#ffded2');toast(a.name+'에게 '+(a.kind==='cow'?'건초':a.kind==='hen'||a.kind==='silkie'?'곡물':'사료')+'를 줬어요! +'+gain+' 코인')}
  else{if(currentTime-a.lastPet<8){addParticle(a.x,a.y-25,'♥','#ffded2');return}a.lastPet=currentTime;state.coins+=a.kind==='cow'?6:a.kind==='hen'||a.kind==='silkie'?4:2;const icon=a.kind==='cow'?'🥛':a.kind==='hen'||a.kind==='silkie'?'🥚':'♥';addParticle(a.x,a.y-25,icon);toast(a.name+(icon==='♥'?'가 좋아해요!':icon==='🥛'?'에게 우유를 받았어요!':'에게 달걀을 받았어요!'))}sound('harvest');stats();
 }
 function complete(j){if(j.type==='plot')doPlot(j);else if(j.type==='trap')putTrap(j);else if(j.type==='catch'){if(mouseList.includes(j.mouse)&&!j.mouse.leaving)releaseMouse(j.mouse)}else if(j.type==='release'){if(j.trap.caught){let m=j.trap.mouse||{x:j.trap.x,y:j.trap.y};if(!mouseList.includes(m))mouseList.push(m);releaseMouse(m,j.trap)}}else if(j.type==='animal')care(j.animal,j.feed);else if(j.type==='remove'){const i=state.traps.indexOf(j.trap);if(i>=0){state.traps.splice(i,1);toast('쥐덫을 회수했어요.');stats()}}
@@ -228,7 +299,7 @@ function mouseUpdate(dt){
 }
 function update(dt){
  currentTime+=dt;state.elapsed+=dt;state.day=1+Math.floor(state.elapsed/100);
- for(const p of state.plots){if(p.state==='crop'&&!p.sick)p.age=Math.min(crops[p.crop].time,p.age+dt*(p.water?1.7:1))}
+ for(const p of state.plots){if(p.state==='crop'&&!p.sick)p.age=Math.min(crops[p.crop].time,p.age+dt*(p.water||has('sprinkler')?1.7:1))}
  mouseClock+=dt;if(mouseClock>mouseDelay){mouseClock=0;mouseDelay=rnd(27,42);spawnMouse()}mouseUpdate(dt);
  if(!activeJob&&queue.length)activeJob=queue.shift();
  actor.moving=false;
@@ -268,10 +339,17 @@ function cropArt(c,id,x,y,s,stage=1){
 function drawTree(c,x,y,s=1,variant=0){c.save();c.translate(x,y);c.scale(s,s);shadow(c,5,18,30,12);rr(c,-5,-9,10,28,3,'#8d6036','#6c4c29',1);ell(c,0,-12,24,24,'#3d8545');ell(c,-14,-13,17,17,'#4f9850');ell(c,10,-18,21,21,'#469147');ell(c,-1,-26,19,18,'#64ad55');ell(c,-9,-30,10,8,'#78bb60');ell(c,15,-23,8,7,'#6fb65b');if(variant){for(let j=0;j<4;j++){ell(c,-12+j*8,-15+(j%2)*8,3.2,3.5,variant===1?'#e68f39':'#efcd5d')}}c.restore()}
 function bush(c,x,y,s){c.save();c.translate(x,y);c.scale(s,s);shadow(c,1,5,19,7);ell(c,-11,1,12,11,'#4d9147');ell(c,10,0,13,11,'#49984c');ell(c,0,-5,16,13,'#71ab54');ell(c,-6,-9,8,6,'#8ac56a');c.restore()}
 function hay(c,x,y,s=1){c.save();c.translate(x,y);c.scale(s,s);shadow(c,5,6,28,12);rr(c,-23,-16,45,31,7,'#d8ad49','#b38537',2);path(c,[[-23,-15],[-10,-24],[25,-24],[23,-9],[-22,-7]],'#f1cd6c','#cfa64c',1);path(c,[[23,-15],[27,-23],[27,6],[23,15]],'#be8f36');for(let i=0;i<8;i++)line(c,-19,-10+i*3,19,-10+i*3,i%2?'#e7bf56':'#be913f',.9);line(c,-9,-19,-9,14,'#926a30',3);line(c,10,-20,10,14,'#926a30',3);c.restore()}
-function fence(c,x1,y1,x2,y2){let d=Math.hypot(x2-x1,y2-y1),dx=(x2-x1)/d,dy=(y2-y1)/d;
- line(c,x1,y1-10,x2,y2-10,'#98764b',8);line(c,x1,y1-11,x2,y2-11,'#f2d6a3',5);line(c,x1,y1+3,x2,y2+3,'#98764b',7);line(c,x1,y1+2,x2,y2+2,'#e7c38c',4);
- let n=Math.ceil(d/42);for(let i=0;i<=n;i++){let x=x1+dx*d*i/n,y=y1+dy*d*i/n;shadow(c,x+2,y+10,6,3);rr(c,x-4,y-18,8,34,2,'#c99e64','#8d6d41',1.3);path(c,[[x-5,y-17],[x,y-22],[x+5,y-17]],'#f2d5a1');line(c,x-1,y-14,x-1,y+10,'#e5bc81',1.3)}
+function fence(c,x1,y1,x2,y2,white=has('fence')){let d=Math.hypot(x2-x1,y2-y1),dx=(x2-x1)/d,dy=(y2-y1)/d;
+ line(c,x1,y1-10,x2,y2-10,white?'#a2b1ac':'#98764b',8);line(c,x1,y1-11,x2,y2-11,white?'#fcfff6':'#f2d6a3',5);line(c,x1,y1+3,x2,y2+3,white?'#a2b1ac':'#98764b',7);line(c,x1,y1+2,x2,y2+2,white?'#eaf4ee':'#e7c38c',4);
+ let n=Math.ceil(d/42);for(let i=0;i<=n;i++){let x=x1+dx*d*i/n,y=y1+dy*d*i/n;shadow(c,x+2,y+10,6,3);rr(c,x-4,y-18,8,34,2,white?'#fffdf5':'#c99e64',white?'#99aaa4':'#8d6d41',1.3);path(c,[[x-5,y-17],[x,y-22],[x+5,y-17]],white?'#fffdf5':'#f2d5a1');line(c,x-1,y-14,x-1,y+10,white?'#d8e6df':'#e5bc81',1.3)}
 }
+function drawFlower(c,x,y,s=1,col='#ed8da5'){c.save();c.translate(x,y);c.scale(s,s);line(c,0,8,0,-3,'#40884a',2);ell(c,-3,4,3,1.7,'#6ab956',-.5);ell(c,4,1,3,1.7,'#6ab956',.5);for(let i=0;i<5;i++){const a=i*Math.PI*2/5;ell(c,Math.cos(a)*3.8,Math.sin(a)*3.8-4,3.2,3.2,col)}ell(c,0,-4,1.9,1.9,'#ffdc6c');c.restore()}
+function drawFlowerBorder(c){const shades=['#ef8fa5','#fff2a0','#d6b3ed','#f5f1dc','#ecaa63'];for(let i=0;i<30;i++){const x=FIELD.x-3+i*(FIELD.w+6)/29;drawFlower(c,x,FIELD.y-19,1.15,shades[i%shades.length]);drawFlower(c,x,FIELD.y+FIELD.h+17,1.15,shades[(i+2)%5])}for(let i=0;i<14;i++){const y=FIELD.y+i*FIELD.h/13;drawFlower(c,FIELD.x-19,y,1,shades[(i+1)%5]);drawFlower(c,FIELD.x+FIELD.w+19,y,1,shades[i%5])}}
+function drawFieldBorder(c,x,y,w,h){rr(c,x,y,w,h,8,null,'#71482c',8);rr(c,x,y,w,h,8,null,'#d7a06a',5);for(let xx=x+20;xx<x+w;xx+=40){line(c,xx,y-3,xx,y+3,'#8d6039',1.5);line(c,xx,y+h-3,xx,y+h+3,'#8d6039',1.5)}for(let yy=y+20;yy<y+h;yy+=40){line(c,x-3,yy,x+3,yy,'#8d6039',1.5);line(c,x+w-3,yy,x+w+3,yy,'#8d6039',1.5)}}
+function drawSprinkler(c,x,y,time=0,s=1,water=true){c.save();c.translate(x,y);c.scale(s,s);shadow(c,0,6,12,4);rr(c,-10,3,20,7,3,'#6c8290','#425b65',1);rr(c,-3,-11,6,16,2,'#aac2cc','#577a8a',1);ell(c,0,-11,9,4,'#417eae',0,'#2b577c',1);ell(c,0,-12,4,2,'#c5e7f3');
+ if(water){for(let j=0;j<5;j++){let a=time*1.7+j*Math.PI*2/5;let radius=25+(Math.sin(time*3+j)+1)*8;let dx=Math.cos(a)*radius,dy=Math.sin(a)*radius*.58;line(c,Math.cos(a)*9,-11+Math.sin(a)*5,dx,dy-8,'#b8ebf3ae',1.8);ell(c,dx,dy-8,2.2,3,'#8fdee8')}}c.restore()}
+function drawPond(c,x,y,s=1){c.save();c.translate(x,y);c.scale(s,s);ell(c,1,3,48,26,'#75964d',0);ell(c,0,0,43,23,'#8eac8a',0,'#e5ddbb',4);ell(c,0,0,38,18,'#59adca',0,'#367f9e',2);ell(c,-6,-4,29,10,'#8dd0db',.10);ell(c,-18,-7,13,2,'#d2f1e9',-.12);ell(c,16,6,8,5,'#61a65b');path(c,[[17,6],[21,2],[22,7]],'#58aacc');ell(c,-15,8,9,4,'#62a55b');drawFlower(c,20,5,.65,'#f1a8b9');ell(c,9,-4,4,2,'#e9af50',.1);path(c,[[5,-4],[1,-7],[1,-2]],'#e9af50');c.restore()}
+function drawHayShed(c,x,y,s=1){c.save();c.translate(x,y);c.scale(s,s);shadow(c,0,14,47,10);rr(c,-42,-31,84,50,5,'#b99058','#795638',2);rr(c,-35,-24,70,41,3,'#735036','#69442c',1);hay(c,-15,2,.7);hay(c,19,2,.7);path(c,[[-49,-30],[0,-57],[49,-30],[41,-23],[-41,-23]],'#806249','#604b35',2);path(c,[[-49,-30],[0,-57],[49,-30]],'#c8a367');rr(c,-44,-26,6,48,2,'#e0ba80','#9c7646',1);rr(c,38,-26,6,48,2,'#e0ba80','#9c7646',1);c.restore()}
 const background=document.createElement('canvas');background.width=W;background.height=H;const bg=background.getContext('2d');
 function makeBackground(){
  let gradient=bg.createLinearGradient(0,0,W,H);gradient.addColorStop(0,'#94c969');gradient.addColorStop(.5,'#83b958');gradient.addColorStop(1,'#a1cb67');bg.fillStyle=gradient;bg.fillRect(0,0,W,H);
@@ -283,8 +361,10 @@ function makeBackground(){
  rr(bg,821,180,349,386,20,'#abd275','#719c49',3);
  for(let i=0;i<220;i++){let x=835+seeded(i+812)*322,y=193+seeded(i+790)*350;for(let j=0;j<3;j++)line(bg,x+j*2,y,x-2+j*2,y-4-j,'#79a74a88',1.4)}
  // Field foundations
- rr(bg,FIELD.x-13,FIELD.y-13,FIELD.w+26,FIELD.h+26,14,'#b38655','#755337',3);
- rr(bg,FIELD.x-5,FIELD.y-5,FIELD.w+10,FIELD.h+10,8,'#a36e43');
+ rr(bg,FIELD.x-13,FIELD.y-13,FIELD.w+26,FIELD.h+26,14,has('border')?'#b9d394':'#b38655',has('border')?'#83562e':'#755337',3);
+ rr(bg,FIELD.x-5,FIELD.y-5,FIELD.w+10,FIELD.h+10,8,has('soil')?'#725034':'#a36e43');
+ if(has('border'))drawFieldBorder(bg,FIELD.x-10,FIELD.y-10,FIELD.w+20,FIELD.h+20);
+ if(has('flowers'))drawFlowerBorder(bg);
  // Orchard
  for(let i=0;i<12;i++){let x=23+i*67,y=46+seeded(i+18)*30;drawTree(bg,x,y,.87+seeded(i)*.42,i%3?0:1)}
  // Water well
@@ -293,22 +373,22 @@ function makeBackground(){
  for(let i=0;i<100;i++){let x=10+seeded(i+510)*1180,y=10+seeded(i+676)*630;if((x>FIELD.x-20&&x<FIELD.x+FIELD.w+20&&y>FIELD.y-25&&y<FIELD.y+FIELD.h+30)||(x>797&&y>155&&y<575))continue;line(bg,x,y,x+1,y-5,'#4e954b',1);ell(bg,x,y-6,2.6,2.6,i%2?'#fff3b7':'#f0adba')}
  for(let i=0;i<11;i++)bush(bg,30+i*105,640,.78+seeded(i+103)*.3)
  // Farm barn
- shadow(bg,927,163,100,20);rr(bg,838,70,171,96,4,'#c85b45','#873f32',2);for(let i=0;i<14;i++)line(bg,842+i*12,71,842+i*12,165,'#a64d3b',1.5);
- path(bg,[[823,79],[922,21],[1024,80],[1006,89],[841,89]],'#864536','#633d2f',3);path(bg,[[823,79],[922,21],[1024,80]],'#d17d51');for(let i=0;i<6;i++)line(bg,840+i*13,69-i*7,1007-i*13,69-i*7,'#b56846',2);
+ shadow(bg,927,163,100,20);rr(bg,838,70,171,96,4,has('barn')?'#eee6cd':'#c85b45',has('barn')?'#698c99':'#873f32',2);for(let i=0;i<14;i++)line(bg,842+i*12,71,842+i*12,165,has('barn')?'#c8cbbd':'#a64d3b',1.5);
+ path(bg,[[823,79],[922,21],[1024,80],[1006,89],[841,89]],has('barn')?'#315d84':'#864536',has('barn')?'#29485f':'#633d2f',3);path(bg,[[823,79],[922,21],[1024,80]],has('barn')?'#5b9cca':'#d17d51');for(let i=0;i<6;i++)line(bg,840+i*13,69-i*7,1007-i*13,69-i*7,has('barn')?'#477da7':'#b56846',2);
  rr(bg,881,103,81,63,2,'#653f30','#fff0ca',3);line(bg,921,104,921,164,'#e3b78f',3);line(bg,884,107,918,158,'#d8ae86',3);line(bg,959,107,925,158,'#d8ae86',3);rr(bg,853,103,19,24,3,'#b7dce1','#fae7be',3);rr(bg,971,103,19,24,3,'#b7dce1','#fae7be',3);rr(bg,901,59,42,22,4,'#f5dcaa','#805132',2);label(bg,'목장',922,71,.95,'#604a2c');
  // Silo and forest rehoming grove
  shadow(bg,1047,147,28,9);rr(bg,1026,74,40,75,10,'#decaa5','#aa8960',2);for(let j=0;j<5;j++)line(bg,1027,82+j*13,1064,82+j*13,'#b9a47c',2);path(bg,[[1021,77],[1046,51],[1071,77]],'#829599','#637b7a',2);
  for(let i=0;i<4;i++)drawTree(bg,1100+i%2*65,62+Math.floor(i/2)*57,1.05,0);rr(bg,1091,130,97,24,8,'#f4e3af','#987648',1.5);label(bg,'🌳 안전한 숲',1140,142,.94,'#4c6b36');
- hay(bg,847,209,.8);hay(bg,1134,223,.85);hay(bg,1128,248,.74);
+ hay(bg,847,209,.8);hay(bg,1134,223,.85);hay(bg,1128,248,.74);if(has('hay'))drawHayShed(bg,1115,230,.95);
  // Water trough and chicken coop in pasture
- rr(bg,1060,510,85,29,8,'#ab8257','#795b3c',2);rr(bg,1067,515,70,17,6,'#85c9ca','#517e85',2);line(bg,1077,519,1122,519,'#bce9e3',2);shadow(bg,855,530,26,8);rr(bg,835,491,53,43,4,'#c79c69','#876347',2);path(bg,[[830,494],[861,472],[893,494]],'#bb6948','#774d37',2);rr(bg,850,506,20,28,4,'#724e35');
+ if(has('pond'))drawPond(bg,1091,525,1.25);else{rr(bg,1060,510,85,29,8,'#ab8257','#795b3c',2);rr(bg,1067,515,70,17,6,'#85c9ca','#517e85',2);line(bg,1077,519,1122,519,'#bce9e3',2)}shadow(bg,855,530,26,8);rr(bg,835,491,53,43,4,'#c79c69','#876347',2);path(bg,[[830,494],[861,472],[893,494]],'#bb6948','#774d37',2);rr(bg,850,506,20,28,4,'#724e35');
  fence(bg,821,177,1174,177);fence(bg,1174,177,1174,566);fence(bg,821,177,821,432);fence(bg,821,489,821,566);fence(bg,821,566,1174,566);
  // Wooden farm sign
  rr(bg,70,126,104,33,7,'#f2d8a1','#99794a',2);line(bg,78,159,78,173,'#94734b',5);line(bg,165,159,165,173,'#94734b',5);label(bg,'우리 텃밭',122,143,1.15,'#6b502c');
 }
 makeBackground();
 function drawPlot(i){const p=state.plots[i],{x,y}=locate(i),l=x-cw/2+3,t=y-ch/2+3,w=cw-6,h=ch-6;
- rr(ctx,l,t,w,h,7,p.state==='raw'?'#b88a58':p.water?'#855938':'#a77448','#855b38',1);
+ rr(ctx,l,t,w,h,7,has('soil')?(p.state==='raw'?'#9a6d48':p.water?'#684932':'#805837'):(p.state==='raw'?'#b88a58':p.water?'#855938':'#a77448'),has('soil')?'#d7a94d':'#855b38',1);
  for(let j=0;j<15;j++){const xx=l+4+seeded(i*80+j)*Math.max(1,w-8),yy=t+4+seeded(i*80+j+31)*Math.max(1,h-8);ell(ctx,xx,yy,1+seeded(i*80+j+51)*2,1,p.state==='raw'?'#956c46':'#c08e5b88')}
  if(p.state!=='raw'){for(let row=0;row<3;row++){const yy=t+14+row*27;rr(ctx,l+6,yy,w-12,4,2,'#76503450');line(ctx,l+8,yy+3,l+w-8,yy+3,'#c28e5c',1.2)}}
  else{for(let j=0;j<3;j++){let xx=l+15+j*22,yy=t+24+seeded(i*3+j)*27;line(ctx,xx,yy,xx-3,yy-5,'#81984b',2);line(ctx,xx,yy,xx+4,yy-5,'#81984b',2)}}
@@ -349,7 +429,7 @@ function drawTractor(){const x=tractor.x,y=tractor.y;ctx.save();ctx.translate(x,
  if(driving&&actor.moving){for(let j=0;j<4;j++)ell(ctx,x-Math.cos(tractor.dir)*(35+j*10)+Math.sin(currentTime*11+j)*3,y-Math.sin(tractor.dir)*(35+j*10)+Math.cos(currentTime*10+j)*6,6+j*2,4+j,'#e1c49c55')}
 }
 function render(){
- ctx.drawImage(background,0,0);for(let i=0;i<32;i++)drawPlot(i);
+ ctx.drawImage(background,0,0);for(let i=0;i<32;i++)drawPlot(i);if(has('sprinkler')){for(let r=0;r<2;r++)for(let col=0;col<4;col++)drawSprinkler(ctx,FIELD.x+(col*2+1)*cw,FIELD.y+(r*2+1)*ch,currentTime+col*.7,.75,true)}
  if(activeJob){ctx.save();ctx.strokeStyle='#fff0ae';ctx.lineWidth=3;ctx.setLineDash([6,5]);ctx.beginPath();ctx.arc(activeJob.x,activeJob.y,25+Math.sin(currentTime*5)*2,0,Math.PI*2);ctx.stroke();ctx.restore()}
  for(const t of state.traps)drawTrap(t);
  const objects=animals.map(a=>({y:a.y,fn:()=>drawAnimal(a)}));
@@ -358,6 +438,46 @@ function render(){
  objects.sort((a,b)=>a.y-b.y).forEach(obj=>obj.fn());
  for(const p of particles){ctx.save();ctx.globalAlpha=Math.min(1,p.life*1.8);ctx.font='900 21px system-ui,sans-serif';ctx.textAlign='center';ctx.lineWidth=4;ctx.strokeStyle='#3c5c39';ctx.strokeText(p.label,p.x,p.y-15);ctx.fillStyle=p.color;ctx.fillText(p.label,p.x,p.y-15);ctx.restore()}
 }
+function previewArt(c,id){
+ c.clearRect(0,0,150,112);rr(c,0,0,150,112,13,'#b7d78d');
+ for(let i=0;i<32;i++){let x=seeded(i+800)*140+5,y=seeded(i+1020)*102+5;line(c,x,y,x-2,y-4,'#83ae6588',1)}
+ if(['flowers','border','sprinkler','soil'].includes(id)){
+   rr(c,19,23,112,66,7,id==='soil'?'#815735':'#ab784c','#895b3b',2);
+   for(let row=0;row<2;row++)for(let col=0;col<3;col++){rr(c,24+col*34,28+row*28,29,24,4,id==='soil'?'#986c3d':'#bd8c59',id==='soil'?'#d5ac53':'#875f40',1);if(id==='soil'||id==='sprinkler')cropArt(c,row?3:0,38+col*34,40+row*28,.57,1)}
+   if(id==='border')drawFieldBorder(c,18,22,114,68);
+   if(id==='flowers'){for(let i=0;i<7;i++){drawFlower(c,22+i*17,13,.95,['#ed8da5','#fff5a2','#c8a5f0'][i%3]);drawFlower(c,22+i*17,99,.95,['#f9b870','#e69ac8','#f9edb1'][i%3])}}
+   if(id==='sprinkler')drawSprinkler(c,75,61,1.3,1.45,true);
+   if(id==='soil'){ell(c,115,19,14,14,'#f4d16d',0,'#c49c4b',2);label(c,'+25%',115,19,.75,'#795323')}
+ }else if(id==='fence'){
+   rr(c,21,29,108,53,6,'#a4cd76');fence(c,17,28,133,28,true);fence(c,17,28,17,88,true);fence(c,133,28,133,88,true);fence(c,17,88,133,88,true);ell(c,74,60,18,10,'#fff5d9',0,'#745d4f',1);ell(c,85,56,9,8,'#fff5d9');ell(c,67,56,6,5,'#5d4e46');ell(c,89,56,1.5,1.5,'#3d352e')
+ }else if(id==='barn'){
+   shadow(c,76,91,49,9);rr(c,34,41,83,49,4,'#eee6cd','#698c99',2);for(let i=0;i<9;i++)line(c,38+i*9,43,38+i*9,89,'#c8cbbd',1);
+   path(c,[[23,44],[75,13],[128,44],[120,49],[31,49]],'#315d84','#29485f',2);path(c,[[23,44],[75,13],[128,44]],'#5b9cca');rr(c,58,57,35,33,2,'#6e6153','#fff1dc',2);line(c,75,58,75,88,'#d8c5a2',2);rr(c,40,57,12,16,2,'#bce1e3','#fff2da',2);rr(c,99,57,12,16,2,'#bce1e3','#fff2da',2);
+ }else if(id==='pond'){drawPond(c,75,60,1.24)}
+ else if(id==='hay'){drawHayShed(c,75,67,1.15)}
+}
+function renderShop(){
+ $('#shopItems').replaceChildren();$('#shopMessage').textContent=shopNotice;
+ document.querySelectorAll('[data-shop-tab]').forEach(b=>{const yes=b.dataset.shopTab===shopTab;b.classList.toggle('selected',yes);b.setAttribute('aria-selected',String(yes))});
+ for(const item of SHOP.filter(i=>i.category===shopTab)){
+   const card=document.createElement('article');card.className='shop-card'+(has(item.id)?' applied':'');
+   const thumb=document.createElement('canvas');thumb.className='shop-preview';thumb.width=150;thumb.height=112;thumb.setAttribute('aria-hidden','true');previewArt(thumb.getContext('2d'),item.id);
+   const detail=document.createElement('div');detail.className='shop-detail';const title=document.createElement('h3');title.textContent=item.name;const desc=document.createElement('p');desc.textContent=item.desc;detail.append(title,desc);
+   const btn=document.createElement('button');btn.className='shop-buy'+(has(item.id)?' equipped':'');
+   if(owned(item.id)){btn.textContent=has(item.id)?'✓ 장식 중 · 빼기':'다시 꾸미기';btn.setAttribute('aria-label',item.name+(has(item.id)?' 장식 빼기':' 다시 꾸미기'))}
+   else{btn.textContent=state.coins>=item.price?'🪙 '+item.price+' 구매':'🪙 '+item.price+' 필요';btn.disabled=state.coins<item.price;btn.setAttribute('aria-label',item.name+' '+item.price+' 코인 구매')}
+   btn.onclick=()=>buyDecor(item.id);card.append(thumb,detail,btn);$('#shopItems').append(card)
+ }
+ stats();
+}
+function buyDecor(id){
+ const item=SHOP.find(x=>x.id===id);if(!item)return;
+ if(owned(id)){if(has(id)){state.decor=state.decor.filter(x=>x!==id);shopNotice=item.name+' 장식을 뺐어요. 다시 무료로 꺼낼 수 있어요.'}else{state.decor.push(id);shopNotice=item.name+' 장식을 다시 설치했어요!'}sound()}
+ else {if(state.coins<item.price)return;state.coins-=item.price;state.owned.push(id);state.decor.push(id);shopNotice=item.name+' 구매 완료! 농장이 더 멋져졌어요.';sound('harvest')}
+ save();makeBackground();render();renderShop();speakGuide(shopNotice,true,true);
+}
+function openShop(){resumeAudio();cancelVoice();shopNotice='수확한 코인으로 원하는 물건을 골라요!';renderShop();$('#shopDialog').showModal();speakGuide('농장 상점에 왔어요. 텃밭과 목장을 꾸며 볼까요?',false,true)}
+function closeShop(){if($('#shopDialog').open)$('#shopDialog').close();cancelVoice();toast('농장으로 돌아왔어요. 코인을 모아 또 꾸며 봐요!',5);render()}
 function unreserve(){for(const m of mouseList)if(m.reserved)m.reserved=false}
 function init(){
  const cropBox=$('#crops');crops.forEach((c,i)=>{const b=document.createElement('button');b.className='crop'+(i===selectedCrop?' active':'');b.setAttribute('aria-label',c.name+' 씨앗');b.setAttribute('aria-pressed',String(i===selectedCrop));const icon=document.createElement('canvas');icon.width=64;icon.height=64;cropArt(icon.getContext('2d'),i,32,30,1.32,1);const span=document.createElement('span');span.textContent=c.name;b.append(icon,span);b.onclick=()=>selectCrop(i);cropBox.append(b)});
@@ -367,25 +487,26 @@ function init(){
  $('#stop').onclick=()=>{unreserve();queue=[];activeJob=null;autoRunning=false;$('#stop').hidden=true;toast('작업을 멈췄어요.')};
  $('#sound').onclick=()=>{resumeAudio();muted=!muted;updateAudioButtons();if(!muted)sound()};
  $('#voice').onclick=()=>{resumeAudio();voiceEnabled=!voiceEnabled;updateAudioButtons();if(!voiceEnabled)cancelVoice();else speakGuide(guideText,false,true)};
- $('#music').onclick=()=>{resumeAudio();if(!bgmEl.src){$('#musicDialog').showModal();return}setMusic(!musicEnabled)};
- $('#musicFile').onchange=e=>{const f=e.target.files?.[0];if(!f)return;if(selectedMusicURL)URL.revokeObjectURL(selectedMusicURL);selectedMusicURL=URL.createObjectURL(f);bgmEl.src=selectedMusicURL;setMusic(true);$('#musicDialog').close()};
- $('#closeMusic').onclick=()=>$('#musicDialog').close();
+ $('#music').onclick=()=>{resumeAudio();setMusic(!musicEnabled)};
+ $('#shopOpen').onclick=openShop;$('#closeShop').onclick=closeShop;$('#shopReturn').onclick=closeShop;
+ $('#shopDialog').addEventListener('cancel',e=>{e.preventDefault();closeShop()});
+ document.querySelectorAll('[data-shop-tab]').forEach(b=>b.onclick=()=>{shopTab=b.dataset.shopTab;shopNotice=shopTab==='field'?'텃밭을 꾸밀 물건을 골라요!':'목장 친구들을 위한 물건을 골라요!';renderShop();sound();speakGuide(shopNotice,false,true)});
  $('#repeatGuide').onclick=()=>{resumeAudio();voiceEnabled=true;updateAudioButtons();speakGuide(guideText,true,true)};
- $('#help').onclick=()=>{cancelVoice();bgmEl.pause();$('#intro').showModal();$('#play').textContent='🔊 농장 계속하기!'};
- $('#play').onclick=()=>{$('#intro').close();resumeAudio();updateAudioButtons();if(bgmEl.src&&musicEnabled)setMusic(true);sound();toast('도구를 골라 주세요. 씨앗을 고르고 갈아 놓은 빈 밭을 눌러 봐요!',6,true,true);try{localStorage.setItem('uri-farm-intro','yes')}catch{}};
+ $('#help').onclick=()=>{cancelVoice();pauseMusic();$('#intro').showModal();$('#play').textContent='🔊 농장 계속하기!'};
+ $('#play').onclick=()=>{$('#intro').close();resumeAudio();updateAudioButtons();if(musicEnabled)startMusic();sound();toast('도구를 골라 주세요. 수확해서 코인을 모으면 상점에서 농장을 꾸밀 수 있어요!',6,true,true);try{localStorage.setItem('uri-farm-intro','yes')}catch{}};
  $('#reset').onclick=()=>{if(confirm('농장을 처음부터 시작할까요? 수확 기록이 모두 지워져요.')){localStorage.removeItem('uri-farm-v1');localStorage.removeItem('uri-farm-intro');location.reload()}};
  let touch=null;
  canvas.addEventListener('pointerdown',e=>{if(!e.isPrimary)return;e.preventDefault();resumeAudio();touch={id:e.pointerId,x:e.clientX,y:e.clientY};try{canvas.setPointerCapture(e.pointerId)}catch{}});
  canvas.addEventListener('pointercancel',()=>{touch=null});
  canvas.addEventListener('pointerup',e=>{if(!touch||touch.id!==e.pointerId)return;e.preventDefault();const moved=Math.hypot(e.clientX-touch.x,e.clientY-touch.y);touch=null;if(moved>28)return;
  const r=canvas.getBoundingClientRect(),scale=Math.min(r.width/W,r.height/H),viewW=W*scale,viewH=H*scale;const x=(e.clientX-r.left-(r.width-viewW)/2)/scale,y=(e.clientY-r.top-(r.height-viewH)/2)/scale;if(x>=0&&x<W&&y>=0&&y<H)clickMap(x,y)});
- window.addEventListener('keydown',e=>{if($('#intro').open)return;const dir={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1],a:[-1,0],d:[1,0],w:[0,-1],s:[0,1]}[e.key];if(dir){e.preventDefault();enqueue({x:clamp(actor.x+dir[0]*60,25,W-25),y:clamp(actor.y+dir[1]*60,25,H-25),type:'move'})}});
+ window.addEventListener('keydown',e=>{if($('#intro').open||$('#shopDialog').open)return;const dir={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1],a:[-1,0],d:[1,0],w:[0,-1],s:[0,1]}[e.key];if(dir){e.preventDefault();enqueue({x:clamp(actor.x+dir[0]*60,25,W-25),y:clamp(actor.y+dir[1]*60,25,H-25),type:'move'})}});
  for(const t of state.traps){if(t.caught){let m={x:t.x,y:t.y,dir:1,caught:true,leaving:false,speed:40};t.mouse=m;mouseList.push(m)}}
  try{if(localStorage.getItem('uri-farm-intro'))$('#play').textContent='🔊 농장 계속하기!'}catch{}
  $('#intro').showModal();updateAudioButtons();
  stats();render();
- let prev=performance.now();function frame(now){if(now-prev>=32){let dt=Math.min(.10,(now-prev)/1000);prev=now;if(!$('#intro').open&&!$('#musicDialog').open&&!document.hidden){update(dt);render()}}requestAnimationFrame(frame)}requestAnimationFrame(frame);
- document.addEventListener('visibilitychange',()=>{if(document.hidden){save();cancelVoice();bgmEl.pause()}else if(musicEnabled&&audioUnlocked&&bgmEl.src&&!$('#intro').open)bgmEl.play().catch(()=>{})});
+ let prev=performance.now();function frame(now){if(now-prev>=32){let dt=Math.min(.10,(now-prev)/1000);prev=now;if(!$('#intro').open&&!$('#shopDialog').open&&!document.hidden){update(dt);render()}}requestAnimationFrame(frame)}requestAnimationFrame(frame);
+ document.addEventListener('visibilitychange',()=>{if(document.hidden){save();cancelVoice();pauseMusic()}else if(musicEnabled&&audioUnlocked&&!$('#intro').open)startMusic()});
 }
 init();
 
